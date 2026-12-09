@@ -9,8 +9,10 @@ import { join } from "node:path";
 const MAX_CHARS = 140; // the gate
 const TARGET_CHARS = 110;
 
+// Pass 2: "asked the neighbors" sets up help; "All three knew it" turns it into
+// proof they've been on my network the whole time.
 const DRAFTS: string[] = [
-  "I forgot my Wi-Fi password, so I knocked next door; all three neighbors knew it.",
+  "I forgot my Wi-Fi password, so I asked the neighbors. All three knew it.",
   "Set the Wi-Fi password to 'CleanYourRoom' and my teenager has typed it 40 times a day without once getting the hint.",
   "My dad reads the Wi-Fi password aloud like a hostage: 'Capital B. No, the big one. Zero. The round one.'",
   "Our guest Wi-Fi password is taped under the router, which is the most security anything in this house has ever had.",
